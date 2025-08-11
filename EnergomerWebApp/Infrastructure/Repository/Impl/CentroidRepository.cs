@@ -5,7 +5,7 @@ namespace EnergomerWebApp.Infrastructure.Repository.Impl
 {
     public class CentroidRepository : IRepository<kml>
     {
-        private const string CENTROIDS_PATH = @".\source\centroids.kml";
+        private const string CENTROIDS_PATH = @"source/centroids.kml";
 
         public async Task<kml> Get()
         {

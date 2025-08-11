@@ -54,8 +54,8 @@ namespace EnergomerWebApp.Domain.Service.Impl
             foreach (var coord in coords)
             {
                 var latlon = coord.Split(",");
-                double latitude = double.Parse(latlon[0].Replace(".", ","));
-                double longitude = double.Parse(latlon[1].Replace(".", ","));
+                double latitude = double.Parse(latlon[0]);
+                double longitude = double.Parse(latlon[1]);
                 var geoCoordinate = new GeoCoordinate(latitude, longitude);
                 geoCoordinates.Add(geoCoordinate);
             }
